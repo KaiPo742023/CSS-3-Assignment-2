@@ -1,0 +1,41 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 10px;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    color: darkred;
+    padding: 10px;
+}
+
+nav {
+    background-color: white;
+    text-align: center;
+    border: 3px dotted darkred;
+    padding: 20px;
+}
+
+nav a {
+    color: purple;
+}
+
+main h2 {
+    text-align: center;
+    color: darkred;
+}
+
+main p {
+    margin-top: 40px;
+}
+
+li {
+    font-size: 14px;
+}
+
+footer {
+    margin-top: 50px;
+    font-size: 12px;
+}
